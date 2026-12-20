@@ -12,6 +12,22 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'AW-18643168877');
+
+  // Conversión de Google Ads: clic en un enlace telefónico
+  function gtag_report_conversion(url) {
+    var callback = function () {
+      if (typeof(url) != 'undefined') {
+        window.location = url;
+      }
+    };
+    gtag('event', 'conversion', {
+      'send_to': 'AW-18643168877/l4RXCMaw59AdEO3c4LlF',
+      'value': 1.0,
+      'currency': 'CLP',
+      'event_callback': callback
+    });
+    return false;
+  }
 </script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap">
 <style>
@@ -72,13 +88,13 @@ footer{border-top:1px solid var(--line);padding:32px 0 96px;color:var(--mut);fon
 </head>
 <body>
 <div class="top"><div class="wrap">
- <span><a href="tel:+56931124529">+56 9 3112 4529</a> &nbsp;|&nbsp; <span class="on">Atención 24/7</span></span>
+ <span><a href="tel:+56931124529" onclick="return gtag_report_conversion(this.href);">+56 9 3112 4529</a> &nbsp;|&nbsp; <span class="on">Atención 24/7</span></span>
  <a class="hide" href="https://wa.me/56931124529">Escríbenos por WhatsApp</a>
 </div></div>
 <nav><div class="wrap">
  <a class="logo" href="#inicio"><i></i>Grúas Santiago Express</a>
  <ul><li><a href="#servicios">Servicios</a></li><li><a href="#cobertura">Cobertura</a></li><li><a href="#faq">Preguntas</a></li><li><a href="#contacto">Contacto</a></li></ul>
- <a class="btn b1" href="tel:+56931124529">Llamar ahora</a>
+ <a class="btn b1" href="tel:+56931124529" onclick="return gtag_report_conversion(this.href);">Llamar ahora</a>
 </div></nav>
 
 <header class="hero" id="inicio"><div class="wrap">
@@ -86,7 +102,7 @@ footer{border-top:1px solid var(--line);padding:32px 0 96px;color:var(--mut);fon
   <h1>¿Tu auto en panne?<span>Grúa cama 24/7.</span></h1>
   <p class="lead">Grúa cama para autos, camionetas y SUV en todo Santiago. Te contestamos de inmediato, a cualquier hora, y te damos el precio antes de salir.</p>
   <div class="cta">
-   <a class="btn b1" href="tel:+56931124529">Llamar ahora</a>
+   <a class="btn b1" href="tel:+56931124529" onclick="return gtag_report_conversion(this.href);">Llamar ahora</a>
    <a class="btn b2" href="https://wa.me/56931124529?text=Hola%2C%20necesito%20una%20gr%C3%BAa">WhatsApp</a>
   </div>
   <ul class="ticks"><li>Precio claro</li><li>Sin daños al vehículo</li><li>Toda la RM</li></ul>
@@ -123,9 +139,9 @@ footer{border-top:1px solid var(--line);padding:32px 0 96px;color:var(--mut);fon
 
 <footer id="contacto"><div class="wrap">
  <strong>Grúas Santiago Express</strong> · Santiago, Región Metropolitana<br>
- Teléfono: <a href="tel:+56931124529">+56 9 3112 4529</a> · WhatsApp: <a href="https://wa.me/56931124529">escríbenos</a>
+ Teléfono: <a href="tel:+56931124529" onclick="return gtag_report_conversion(this.href);">+56 9 3112 4529</a> · WhatsApp: <a href="https://wa.me/56931124529">escríbenos</a>
 </div></footer>
 
-<div class="sticky"><a class="btn b1" href="tel:+56931124529">Llamar</a><a class="btn b2" href="https://wa.me/56931124529">WhatsApp</a></div>
+<div class="sticky"><a class="btn b1" href="tel:+56931124529" onclick="return gtag_report_conversion(this.href);">Llamar</a><a class="btn b2" href="https://wa.me/56931124529">WhatsApp</a></div>
 </body>
 </html>
